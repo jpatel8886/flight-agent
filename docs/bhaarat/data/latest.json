@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:20:51+00:00",
+ "generated_at": "2026-11-29T00:35:50+00:00",
  "currency": "USD",
  "avoid_countries": [
   "United Arab Emirates",
@@ -1243,7 +1243,7 @@
      "lounges": {}
     },
     {
-     "source": "Google Flights",
+     "source": "Skiplagged",
      "strategy": "direct",
      "price": 228.0,
      "currency": "USD",
@@ -1251,24 +1251,24 @@
       {
        "origin": "SFO",
        "destination": "LAX",
-       "depart": "2026-11-29T11:44",
-       "arrive": "2026-11-29T13:11",
-       "carrier": "",
-       "flight_number": "",
-       "duration_min": 87
+       "depart": "2026-11-29T13:50",
+       "arrive": "2026-11-29T15:25",
+       "carrier": "UA",
+       "flight_number": "UA2610",
+       "duration_min": 95
       },
       {
        "origin": "LAX",
        "destination": "PHX",
-       "depart": "2026-11-29T15:07",
-       "arrive": "2026-11-29T17:37",
-       "carrier": "",
-       "flight_number": "",
-       "duration_min": 90
+       "depart": "2026-11-29T16:20",
+       "arrive": "2026-11-29T18:56",
+       "carrier": "UA",
+       "flight_number": "UA4648",
+       "duration_min": 96
       }
      ],
      "airlines": [
-      "Delta"
+      "United Airlines"
      ],
      "via": "",
      "separate_tickets": false,
@@ -1276,7 +1276,7 @@
      "links": [
       {
        "name": "Google Flights",
-       "url": "https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjYtMTEtMjlqBRIDU0ZPcgUSA1BIWEIBAUgBmAEC&hl=en&curr=USD"
+       "url": "https://www.google.com/travel/flights?q=Flights%20from%20SFO%20to%20PHX%20on%202026-11-29"
       },
       {
        "name": "Skyscanner",
@@ -1296,16 +1296,16 @@
       }
      ],
      "notes": [],
-     "also_seen": {
-      "Skiplagged": 228.0
+     "also_seen": {},
+     "score": 329.5,
+     "sellers": {
+      "FAST": 228.0
      },
-     "score": 341.2,
-     "sellers": {},
-     "key": "6d3d108c119b",
+     "key": "9538ca842cf4",
      "origin": "SFO",
      "destination": "PHX",
      "stops": 1,
-     "total_minutes": 293,
+     "total_minutes": 246,
      "layovers": [
       "LAX"
      ],
@@ -1325,12 +1325,12 @@
     "DXB": {
      "forced": null,
      "self_transfer": null,
-     "skipped": true
+     "skipped": false
     },
     "DOH": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "AUH": {
      "forced": null,
@@ -1340,7 +1340,7 @@
     "JED": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "KWI": {
      "forced": null,
@@ -1350,7 +1350,7 @@
     "MCT": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "BAH": {
      "forced": null,
@@ -1360,12 +1360,12 @@
     "IST": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "DEL": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "BOM": {
      "forced": null,
@@ -1380,12 +1380,12 @@
     "CDG": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "FRA": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "AMS": {
      "forced": null,
@@ -1395,12 +1395,12 @@
     "MUC": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "ZRH": {
      "forced": null,
      "self_transfer": null,
-     "skipped": false
+     "skipped": true
     },
     "VIE": {
      "forced": null,
